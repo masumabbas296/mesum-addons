@@ -3,7 +3,7 @@
  * Plugin Name: Majwala Addons
  * Plugin URI: 
  * Description: A collection of widgets and tools for wordpress blog.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires at least: 6.4
  * Requires PHP: 7.4
  * Author: MESUM ABBAS JAFARI
@@ -18,7 +18,7 @@ if (!defined('WPINC')) {
     die;
 }
 
-define('MAJWALA_ADDONS_VERSION', '1.0.0');
+define('MAJWALA_ADDONS_VERSION', '1.0.1');
 define('MAJWALA_ADDONS_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('MAJWALA_ADDONS_PLUGIN_URL', plugin_dir_url(__FILE__));
 
